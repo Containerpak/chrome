@@ -4,7 +4,7 @@
   "name": "Google-Chrome",
   "description": "Google Chrome web browser.",
   "version": "153.0.8010.36-1",
-  "image": "ghcr.io/containerpak/chrome-cpak@sha256:13eb9367e07bcc07f5e1c171f982792ede8f3e0b5ea901aea86932d27e6d7bc3",
+  "image": "ghcr.io/containerpak/chrome-cpak@sha256:04bbc07b70df5a07d35c3040e064450955e8494ddfe5a76c1495af0fb6ab865e",
   "binaries": [
     "/usr/local/bin/google-chrome"
   ],
